@@ -1,0 +1,4 @@
+sent_at: 2026-07-31T04:30:00Z
+trigger: cron midday automation
+status: success
+response: {"StatusCode":0,"StatusMessage":"success","code":0,"data":{},"msg":"success"}
